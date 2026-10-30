@@ -38,18 +38,20 @@ Use a note to:
 
 Do not use a note for general discussion, or for information that OpenStreetMap does not use. For example, do not write "I was here on Saturday".
 
+
 ## Example
 
-You walk past a shop and see that it has closed. The map still shows it.
+Here is a real open note, [note 5369308](https://www.openstreetmap.org/note/5369308). It says that two stations are connected by a tunnel, and that this connection is missing from the map.
 
-1. You add a note on the shop: "This shop is closed and does not exist anymore." The note is now open.
-2. A mapper reads your note and checks it.
-3. The mapper updates the map and resolves the note.
-4. Seven days later, the note is hidden and no longer shows on the map.
+1. Someone knows that the Franklin Ave and Botanic Garden stations are connected by a tunnel. The map does not show it. They add a note at that place and write a short message.
+2. The note shows on the map as a red marker. It is open, because nobody has dealt with it yet.
+3. A mapper reads the note and checks it. If it is correct, the mapper adds the tunnel to the map and resolves the note.
+4. Seven days after the note is resolved, it is hidden and no longer shows on the map.
 
-![An open note on the map with a short message about a closed shop.](link-to-note-screenshot)
+![Open note on the map, shown as a red marker, with a message that the Franklin Ave and Botanic Garden stations are connected by a tunnel that needs to be mapped.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/4c3291d9473e48ca78cbcabfbd558ce6dd0df4bc/open_note_example.png)
 
-*Figure 2. An open note on the OpenStreetMap map.*
+*Figure 2. An open note on the OpenStreetMap map (note 5369308).*
+
 
 ## Related topics
 
