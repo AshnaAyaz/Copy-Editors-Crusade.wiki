@@ -10,7 +10,7 @@
 **Sharing, exporting and reporting**
 - [[How to Add a Marker to a Shared Map]]
 - [[How to Export a Map Image]]
-- [[What Are Map Notes]]
+- [[What Are Map Notes?]]
 - [[How to Report a Map Problem with a Note]]
 - [[OSM Attribution Requirements]]
 
