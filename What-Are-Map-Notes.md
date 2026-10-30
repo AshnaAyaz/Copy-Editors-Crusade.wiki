@@ -1,5 +1,3 @@
-# What Are Map Notes?
-
 ## Summary
 
 A map note is a short comment that you pin to a place on the OpenStreetMap map. You use it to tell mapmakers about a problem or about something that is missing. This page explains what notes are, who can use them, and what happens to a note after you add it.
