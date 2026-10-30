@@ -20,7 +20,8 @@ Anyone can add a note, with or without an account. If you log in first, your not
 
 A note goes through four stages.
 
-![Diagram of the four stages of a note: new, open, resolved and hidden.]()
+![Diagram of the four stages of a note: new, open, resolved and hidden.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/main/note-life-cycle-markers.png)
+
 *Figure 1. The life of a map note, from new to hidden.*
 
 - **New:** you are still writing the note.
