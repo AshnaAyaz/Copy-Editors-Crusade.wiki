@@ -43,20 +43,32 @@ Your note shows on the map as a red marker. This means it is open, because nobod
 
 Your note shows on the map as a red marker. This means it is open, because nobody has dealt with it yet. Other people can reply to it. A mapper may check it, update the map and resolve the note.
 
-![Open note on the map, shown as a red marker, with a message.](link-to-note-screenshot)
+  ![Open note on the map, shown as a red marker, with a message.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/6cc571a53d03a3f643cc90f1888b0e13edb449b1/open_note_your_message.png)
 
 *Figure 4. An open note on the map.*
 
 To learn more about notes and their stages, see [What Are Map Notes?](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/What-Are-Map-Notes%3F).
 
+
 ## Example
 
-You are walking in a park, and you see that the map shows a path that does not exist. You follow the steps above. You search for the park, zoom in, click **Add a note to the map**, move the marker onto the path, and write your message. Then you click **Add Note**.
+Imagine that a pharmacy in Ferney-Voltaire has a new name, but the map still shows the old one. You want to tell mappers.
 
-Your message should tell mappers exactly what is wrong. Compare these two messages:
+1. You go to [openstreetmap.org](https://www.openstreetmap.org).
+2. You type `ferney voltaire` in the search box on the left, and click the magnifying glass button.
+3. You zoom in on the map until you can see the pharmacy.
+4. You click the **Add a note to the map** button.
+5. You move the marker onto the pharmacy.
+6. In the **New Note** box, you type:
+
+   `The name of this pharmacy has changed. It is now called Pharmacie Levent. The map still shows the old name, Pharmacie Revol.`
+
+7. You click **Add Note**.
+
+Your note shows on the map as a red marker. A mapper can now check it and update the name of the pharmacy.
+
+A clear message says what is wrong and where. Compare these two messages:
 
 | Unclear | Clear |
 |---|---|
-| path wrong | The east-west path on the map does not exist on the ground. |
-
-The clear message says what is wrong and where, so a mapper can check it and fix the map.
+| wrong name | The name of this pharmacy has changed. It is now called Pharmacie Levent. The map still shows the old name, Pharmacie Revol. |
