@@ -30,7 +30,7 @@ This page explains the OpenStreetMap (OSM) terms you will meet most often as a b
 | **Value** | The second part of a tag. In `building=yes`, the value is `yes`. | [[Tags and Map Features]] |
 | **Way** | Nodes joined in order to form a line or a loop, such as a road or a building outline. | [[OSM Data Elements: Nodes, Ways and Relations]] |
 
-<img width="800" alt="OpenStreetMap with the café Mandarine Koueider highlighted on the map. The left panel identifies it as a node, shows its location and changeset number, and lists its tags as keys and values, including amenity=cafe and shop=bakery." src="PASTE-GITHUB-UPLOADED-IMAGE-URL-HERE" />
+<img width="1364" height="606" alt="image" src="https://github.com/user-attachments/assets/968c381a-b59c-4e0e-8e26-2d1c86b6c203" />
 
 *Figure 1. A node on OpenStreetMap and its tags. Each tag is a key and a value, such as `amenity=cafe`.*
 
