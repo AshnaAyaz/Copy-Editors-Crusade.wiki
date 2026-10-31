@@ -12,7 +12,7 @@
 - [[How to Export a Map Image]]
 - [[What Are Map Notes?]]
 - [[How to Report a Map Problem with a Note]]
-- [[OSM Attribution Requirements]]
+- [[Map Note Markers and Statuses]]
 
 **Getting started with editing**
 - [[How to Create an OSM Account]]
