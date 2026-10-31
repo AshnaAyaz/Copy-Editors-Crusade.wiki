@@ -32,12 +32,12 @@ Use a note to tell mappers about a mistake on the map, or about something that i
 
 Your note shows on the map as a red marker. This means it is open, because nobody has dealt with it yet. Other people can reply to it. A mapper may check it, update the map and resolve the note.
 
+
    ![Open note on the map, shown as a red marker, with a message.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/6cc571a53d03a3f643cc90f1888b0e13edb449b1/open_note_your_message.png)
 
 *Figure 4. An open note on the map.*
 
 To learn more about notes and their stages, see [What Are Map Notes?](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/What-Are-Map-Notes%3F).
-
 
 ## Example
 
