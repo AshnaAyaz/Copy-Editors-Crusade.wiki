@@ -61,3 +61,9 @@ A clear message says what is wrong and where. Compare these two messages:
 | Unclear | Clear |
 |---|---|
 | wrong name | The name of this pharmacy has changed. It is now called Pharmacie Levent. The map still shows the old name, Pharmacie Revol. |
+
+## Related topics
+
+- [What Are Map Notes?](What-Are-Map-Notes%3F)
+- [Map Note Markers and Statuses](Map-Note-Markers-and-Statuses)
+- [How to View Notes on the Map](How-to-View-Notes-on-the-Map)
