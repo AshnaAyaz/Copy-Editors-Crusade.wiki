@@ -23,12 +23,12 @@ Use a note to tell mappers about a mistake on the map, or about something that i
 
 5. Move the marker to the exact spot of the problem.
 6. In the **New Note** box, write a short, clear message that tells mappers what is wrong or missing. Write plain text. Web addresses become links, but other formatting does not work.
+7. Click **Add Note** to send your note.
 
-   ![The map with the new note marker on the spot of the problem, and the New Note box with a message typed in the text box.](link-to-screenshot-2)
+   ![The map with the new note marker on the spot of the problem, and the New Note box with a message typed in the text box.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/bf1244ed1137ac4631e550d3d06874c91c83d382/new_note_with_message.png)
 
    *Figure 2. The new note marker and the New Note box with a message.*
 
-7. Click **Add Note** to send your note.
 
 ## Result
 
