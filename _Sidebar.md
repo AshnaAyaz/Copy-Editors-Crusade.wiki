@@ -8,7 +8,7 @@
 - [[How to Share a Map Link]]
 
 **Sharing, exporting and reporting**
-- [[How to Add a Marker to a Shared Map]]
+- [[How to Add a Note to the Map]]
 - [[How to Export a Map Image]]
 - [[What Are Map Notes?]]
 - [[How to Report a Map Problem with a Note]]
