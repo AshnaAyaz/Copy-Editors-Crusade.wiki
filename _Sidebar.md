@@ -7,12 +7,12 @@
 - [[How to Switch Map Layers]]
 - [[How to Share a Map Link]]
 
-**Sharing, exporting and reporting**
+**Map notes**
+- [[What Are Map Notes?]]
+- [[Map Note Markers and Statuses]]
+- [[How to View Notes on the Map]]
 - [[How to Add a Note to the Map]]
 - [[How to Export a Map Image]]
-- [[What Are Map Notes?]]
-- [[How to View Notes on the Map]]
-- [[Map Note Markers and Statuses]]
 
 **Getting started with editing**
 - [[How to Create an OSM Account]]
