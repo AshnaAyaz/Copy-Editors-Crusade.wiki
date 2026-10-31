@@ -11,7 +11,7 @@
 - [[How to Add a Note to the Map]]
 - [[How to Export a Map Image]]
 - [[What Are Map Notes?]]
-- [[How to Report a Map Problem with a Note]]
+- [[How to View Notes on the Map]]
 - [[Map Note Markers and Statuses]]
 
 **Getting started with editing**
