@@ -1,5 +1,3 @@
-# How to Add a Note to the Map
-
 ## Summary
 
 Use a note to tell mappers about a mistake on the map, or about something that is missing. This task takes about two minutes. At the end, your note shows on the map as a marker.
