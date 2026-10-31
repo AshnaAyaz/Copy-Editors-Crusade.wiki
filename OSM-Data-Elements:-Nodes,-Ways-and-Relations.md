@@ -4,7 +4,7 @@ OpenStreetMap (OSM) represents mapped features using three kinds of building blo
 
 ## Detailed Overview
 
-<img width="800" alt="Diagram of the OpenStreetMap data elements: a node as a single point (a bench), a way as connected nodes in a line (a road), a closed way as a loop of nodes around a shaded shape (a building), and a relation as a dashed box grouping a route line and its stops (a bus route)" src="PASTE-GITHUB-UPLOADED-IMAGE-URL-HERE" />
+<img width="800" <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/ea98e845-e098-4be9-bc70-19bee775ddae" /> src="PASTE-GITHUB-UPLOADED-IMAGE-URL-HERE" />
 
 *Figure 1. The three OpenStreetMap element types, with open and closed ways shown separately.*
 
