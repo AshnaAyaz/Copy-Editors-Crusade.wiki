@@ -5,38 +5,29 @@ Use a note to tell mappers about a mistake on the map, or about something that i
 ## Prerequisites
 
 - A web browser and the OpenStreetMap website, openstreetmap.org.
-- An account is optional. You can add a note without one, but it is better to log in first. Your note is then linked to your username, and you get an email when someone replies or the note is resolved.
+- You do not need an account to add a note. If you have one, log in first. Your note is then linked to your username, and you get an email when someone replies or the note is resolved.
 
-## Procedure
+## Steps
 
 1. Go to [openstreetmap.org](https://www.openstreetmap.org).
-2. Zoom in on the place where the problem is, until you can see it clearly.
-3. On the right side of the map, click the **[CHECK: button name]** button.
+2. In the search box on the left, type the name of the place, then click **Go**.
+3. Zoom in on the map until you can see the problem clearly.
+4. On the right side of the map, click the **Add a note to the map** button. It has a speech bubble with a plus sign.
 
-   ![Map with the add a note button highlighted on the right side of the map.](link-to-screenshot-1)
+   ![The OpenStreetMap website with the first four steps marked: the address bar, the search box with the magnifying glass button, the zoomed map, and the Add a note to the map button.](link-to-screenshot-1)
 
-   *Figure 1. The button for adding a note.*
+   *Figure 1. Steps 1 to 4 on the OpenStreetMap website.*
 
-   You can also right-click the place on the map and choose **[CHECK: menu item name]**.
+   Another way: right-click the place on the map, then choose **Add a note here**.
 
-4. Move the marker to the exact spot of the problem.
-5. In the text box, write a short, clear message.
+5. Move the marker to the exact spot of the problem.
+6. In the **New Note** box, write a short, clear message that tells mappers what is wrong or missing. Write plain text. Web addresses become links, but other formatting does not work.
 
-   ![The note form with a marker on the map and a message typed in the text box.](link-to-screenshot-2)
+   ![The New Note box with a marker on the map and a message typed in the text box.](link-to-screenshot-2)
 
-   *Figure 2. The note form with a message.*
+   *Figure 2. The New Note box with a message.*
 
-6. Click **[CHECK: send button name]** to send your note.
-
-### Write a clear message
-
-- Say what is wrong or missing, and where.
-- Use plain text. Formatting does not work in notes.
-- Do not write general comments or personal information. Notes are public.
-
-| Unclear | Clear |
-|---|---|
-| path wrong | The east-west path on the map does not exist on the ground. |
+7. Click **Add Note** to send your note.
 
 ## Result
 
@@ -47,3 +38,15 @@ Your note shows on the map as a red marker. This means it is open, because nobod
 *Figure 3. An open note on the map.*
 
 To learn more about notes and their stages, see [What Are Map Notes?](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/What-Are-Map-Notes%3F).
+
+## Example
+
+You are walking in a park, and you see that the map shows a path that does not exist. You follow the steps above. You search for the park, zoom in, click **Add a note to the map**, move the marker onto the path, and write your message. Then you click **Add Note**.
+
+Your message should tell mappers exactly what is wrong. Compare these two messages:
+
+| Unclear | Clear |
+|---|---|
+| path wrong | The east-west path on the map does not exist on the ground. |
+
+The clear message says what is wrong and where, so a mapper can check it and fix the map.
