@@ -51,7 +51,7 @@ The new place appears on the map in iD with its icon and name, and the **Save** 
 
 **Adding a new bakery on your street**
 
-Sara notices that a bakery called *Al Nour Bakery* opened last month on her street, but it isn't on OpenStreetMap. She zooms in to her street, clicks **Edit**, then **Edit now**, and clicks **Point**. She places the point on the bakery's building, types `Bakery` in the search box and selects **Bakery**. She types `Al Nour Bakery` in the **Name** field and adds the opening hours shown on the shop door. After she presses **Esc**, the bakery appears on the map with its icon and name, and the **Save** button shows `1`.
+Sara notices that a bakery called *Al Nour Bakery* opened last month on her street, but it isn't on OpenStreetMap. She zooms in to her street, clicks **Edit**, then **Edit now**, and clicks **Point**. She places the point on the bakery's building, types `Bakery` in the search box and selects **Bakery**. She types `Al Nour Bakery` in the **Name** field. She doesn't know its opening hours yet, so she leaves **Hours** empty. After she presses **Esc**, the bakery appears on the map with its icon and name, and the **Save** button shows `1`.
 
 ## Related topics
 
