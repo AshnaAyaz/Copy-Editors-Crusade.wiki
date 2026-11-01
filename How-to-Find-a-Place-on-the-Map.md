@@ -20,7 +20,7 @@ You do not need an OpenStreetMap account to search the map.
    - A type of place in an area, for example `bakery Toronto`
 
   
-<img width="749" height="338" alt="image" src="https://github.com/user-attachments/assets/16dd3508-826f-453c-af02-19357f8a7d0f" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/16dd3508-826f-453c-af02-19357f8a7d0f" />
 
 
    *Figure 1. The Search box*
@@ -31,7 +31,7 @@ You do not need an OpenStreetMap account to search the map.
 
 4. In the results list, click the place you want.
 
-<img width="402" height="298" alt="image" src="https://github.com/user-attachments/assets/e845cba4-5a9e-4e9c-b31e-8e76c8515983" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e845cba4-5a9e-4e9c-b31e-8e76c8515983" />
 
    *Figure 2. Search results*
 
@@ -39,7 +39,7 @@ You do not need an OpenStreetMap account to search the map.
 
 The map moves to the place you selected and zooms in on it. The place is highlighted on the map.
 
-<img width="806" height="488" alt="image" src="https://github.com/user-attachments/assets/d611cdbb-fdcd-4e84-9bb3-465a928a70ce" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d611cdbb-fdcd-4e84-9bb3-465a928a70ce" />
 
 
 *Figure 3. The map showing the selected place*
