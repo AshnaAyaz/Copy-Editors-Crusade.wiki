@@ -18,7 +18,7 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 5. Click the spot on the map where the place is.
    A point appears, and the left panel shows **Select feature type**.
 
-<img width="800" alt="iD editor with numbered red markers: 1 points to the Point button in the top toolbar, 2 to the new point placed on a building, and 3 to the Search feature type box in the left panel, above a list of suggested types such as Restaurant and Park." src="https://github.com/user-attachments/assets/624bbcba-76c8-4f29-b249-20bfe8395a9c" />
+<img width="900" alt="iD editor with numbered red markers: 1 points to the Point button in the top toolbar, 2 to the new point placed on a building, and 3 to the Search feature type box in the left panel, above a list of suggested types such as Restaurant and Park." src="https://github.com/user-attachments/assets/624bbcba-76c8-4f29-b249-20bfe8395a9c" />
 
 *Figure 1. (1) The **Point** button, (2) the new point on the map, and (3) the **Search feature type** box.*
 
@@ -28,7 +28,7 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 8. In the **Name** field, type the name of the place.
 9. Fill in any other fields you are sure about, such as **Address** or **Hours**.
 
-<img width="800" alt="iD editor's Edit feature panel with numbered red markers: 1 points to the Feature Type box showing Bakery, and 2 to the Name field filled in with Test Bakery." src="https://github.com/user-attachments/assets/100fafb5-05d9-49aa-8869-7874715c9ffa" />
+<img width="900" alt="iD editor's Edit feature panel with numbered red markers: 1 points to the Feature Type box showing Bakery, and 2 to the Name field filled in with Test Bakery." src="https://github.com/user-attachments/assets/100fafb5-05d9-49aa-8869-7874715c9ffa" />
 
 *Figure 2. The **Edit feature** panel: (1) the feature type, and (2) the **Name** field.*
 
@@ -43,7 +43,7 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 
 The new place appears on the map in iD with its icon and name, and the **Save** button at the top right shows the number of changes you have made. The place is an unsaved change in iD until you upload it.
 
-<img width="800" alt="iD editor map with numbered red markers: 1 points to the new point labelled Test Bakery, and 2 to the Save button at the top right showing 1." src="https://github.com/user-attachments/assets/fe1cbd49-3ba5-4137-aeab-7ecbcc29ef2c" />
+<img width="900" alt="iD editor map with numbered red markers: 1 points to the new point labelled Test Bakery, and 2 to the Save button at the top right showing 1." src="https://github.com/user-attachments/assets/fe1cbd49-3ba5-4137-aeab-7ecbcc29ef2c" />
 
 *Figure 3. (1) The new place on the map with its name, and (2) the **Save** button showing one change.*
 
