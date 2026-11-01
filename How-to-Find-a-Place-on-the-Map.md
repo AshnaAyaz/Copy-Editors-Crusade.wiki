@@ -19,7 +19,9 @@ You do not need an OpenStreetMap account to search the map.
    - A street or address, for example `100 Queen Street West, Toronto`
    - A type of place in an area, for example `bakery Toronto`
 
-   ![[The Search box at the top left of the OpenStreetMap website, with "Toronto" typed in](https://claude.ai/chat/image-link)](image-link)
+  
+<img width="878" height="484" alt="image" src="https://github.com/user-attachments/assets/87ba00be-23ae-49f0-a9b9-9828b7688491" />
+
    *Figure 1. The Search box*
 
 3. Press **Enter**, or click **Go**.
@@ -28,14 +30,16 @@ You do not need an OpenStreetMap account to search the map.
 
 4. In the results list, click the place you want.
 
-   ![[The search results list on the left side of the page](https://claude.ai/chat/image-link)](image-link)
+<img width="1914" height="837" alt="image" src="https://github.com/user-attachments/assets/0d2b6982-c83c-436e-a360-427a8f41cc56" />
+
    *Figure 2. Search results*
 
 ## Result
 
 The map moves to the place you selected and zooms in on it. The place is highlighted on the map.
 
-![[The map zoomed in on the selected place, with the place highlighted](https://claude.ai/chat/image-link)](image-link)
+<img width="1563" height="883" alt="image" src="https://github.com/user-attachments/assets/ba3a46eb-09ed-4fb9-b240-29788fcd55bb" />
+
 *Figure 3. The map showing the selected place*
 
 ## Example
