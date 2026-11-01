@@ -20,7 +20,7 @@ The people who add information to OpenStreetMap are called **mappers**. Many map
 
 All the information mappers add is stored as **map data**. The OpenStreetMap website uses this data to draw the map you see. Other websites and apps can use the same data to create their own maps.
 
-<img width="1000" height="600" alt="how-openstreetmap-works" src="https://github.com/user-attachments/assets/708e1f07-f10e-4882-b722-7b78c471c14f" />
+<img width="800" alt="how-openstreetmap-works" src="https://github.com/user-attachments/assets/708e1f07-f10e-4882-b722-7b78c471c14f" />
 
 Figure 1. How OpenStreetMap works
 
@@ -34,7 +34,7 @@ The map is never finished. Mappers keep adding new places and updating old ones,
 | Improve the map | Create a free account and start mapping | |
 | Use the map data | Add OSM data to your own app or website | |
 
-<img width="1700" height="840" alt="image" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
 Figure 2. The OpenStreetMap home page
 
 ### Who looks after OpenStreetMap
