@@ -6,7 +6,7 @@ This page explains the OpenStreetMap (OSM) terms you will meet most often as a b
 
 | Term | Meaning | Learn more |
 |---|---|---|
-| **Area** | A space on the map, such as a park or a building. It is usually drawn as a closed way. Larger or more complex areas, such as a lake with an island in it, are drawn as a relation. | [[OSM Data Elements: Nodes, Ways and Relations]] |
+| **Area** | A feature that covers a space, such as a park or building. In OSM, an area can be represented by a suitably tagged closed way or a multipolygon relation. | [[OSM Data Elements: Nodes, Ways and Relations]] |
 | **Armchair mapping** | Mapping from home, using aerial imagery and other sources, without visiting the place. | [[Armchair vs Outdoor Mapping]] |
 | **Changeset** | A group of edits that one mapper uploads together, usually with a comment that describes them. | [[How to Upload Your Changes]] |
 | **Closed way** | A way whose first and last node are the same, so it forms a loop. Depending on its tags, it can be an area, such as a building, or a loop-shaped line, such as a roundabout. | [[OSM Data Elements: Nodes, Ways and Relations]] |
