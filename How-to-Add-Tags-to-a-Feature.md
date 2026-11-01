@@ -3,9 +3,6 @@
 This page lists five selected tags from the Amenity and Building categories in OpenStreetMap. Use the tables to check what each tag describes and read important usage notes. This is not a full tag catalogue. For an explanation of keys and values, see
 [Tags and Map Features](Tags-and-Map-Features).
 
-![Five selected tags](https://github.com/AshnaAyaz/Copy-Editors-Crusade/commit/508c0d0fc5044198e8ede8a2c1305a72faaf7d6c)
-Figure 1. Five selected tags for places to eat and drink and buildings.
-
 ## Places to eat and drink
 
 | Feature | Tag | Description | Usage note |
