@@ -17,7 +17,6 @@ You do not need an OpenStreetMap account to share a map link.
    To find a place quickly, see [[How to Find a Place on the Map]].
 
 3. On the right side of the map, click the **Share** button.
-
    
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/fffd08a3-b2d1-42d7-b86c-ab87aa3908fb" />
 
@@ -30,7 +29,7 @@ You do not need an OpenStreetMap account to share a map link.
    - **Short Link:** a shorter link that is easier to send by message or social media
 
    
-<img width="322" height="639" alt="image" src="https://github.com/user-attachments/assets/f0e1c132-1a49-4dcf-9676-23a88bc197ac" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f0e1c132-1a49-4dcf-9676-23a88bc197ac" />
 
    *Figure 2. The Share panel*
 
