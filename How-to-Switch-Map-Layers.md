@@ -18,14 +18,17 @@ You do not need an OpenStreetMap account to switch layers.
 1. Go to [[openstreetmap.org](https://www.openstreetmap.org/)](https://www.openstreetmap.org).
 2. On the right side of the map, click the **Layers** button.
 
-   ![[The Layers button on the right side of the map, highlighted](https://claude.ai/chat/image-link)](image-link)
+   
+<img width="1906" height="943" alt="image" src="https://github.com/user-attachments/assets/99ef448d-1b84-44e2-a4b4-5f0b75b70ef8" />
+
    *Figure 1. The Layers button*
 
    The **Map Layers** panel opens.
 
 3. Click the layer you want, for example **Transport Map**.
+<img width="305" height="934" alt="image" src="https://github.com/user-attachments/assets/40c2bc4f-86fe-4159-aca5-274c7c4146bb" />
 
-   ![[The Map Layers panel, showing a list of layers](https://claude.ai/chat/image-link)](image-link)
+
    *Figure 2. The Map Layers panel*
 
 ### Turn an overlay on or off (optional)
@@ -42,7 +45,9 @@ You do not need an OpenStreetMap account to switch layers.
 
 The map changes to the layer you chose. If you turned on an overlay, its information appears on top of the map.
 
-![[The map shown in the Transport Map layer](https://claude.ai/chat/image-link)](image-link)
+<img width="1904" height="958" alt="image" src="https://github.com/user-attachments/assets/f91ba111-cfa3-4902-adfa-23089ffd42b4" />
+
+
 *Figure 3. The map after switching to the Transport Map layer*
 
 ## Example
