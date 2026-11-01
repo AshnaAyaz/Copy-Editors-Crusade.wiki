@@ -41,7 +41,7 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 
 ## Result
 
-The new place appears on the map in iD with its icon and name, and the **Save** button at the top right shows the number of changes you have made. The place is an unsaved change in iD until you upload it.
+The new place appears on the map in iD with its icon and name, and the **Save** button at the top right shows the number of changes you have made. The place is not published on OpenStreetMap until you upload it.
 
 <img width="900" alt="iD editor map with numbered red markers: 1 points to the new point labelled Test Bakery, and 2 to the Save button at the top right showing 1." src="https://github.com/user-attachments/assets/fe1cbd49-3ba5-4137-aeab-7ecbcc29ef2c" />
 
