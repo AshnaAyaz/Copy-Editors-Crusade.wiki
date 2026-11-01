@@ -11,8 +11,8 @@
 - [[What Are Map Notes?]]
 - [[Map Note Markers and Statuses]]
 - [[How to View Notes on the Map]]
+- [[How to Resolve a Note ]]
 - [[How to Add a Note to the Map]]
-- [[How to Export a Map Image]]
 
 **Getting started with editing**
 - [[How to Create an OSM Account]]
