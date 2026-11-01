@@ -18,7 +18,7 @@ Create a free OpenStreetMap (OSM) account so you can add and update information 
 3. In **Display Name**, enter the name that other mappers will see.
 4. In **Password**, enter a password.
 5. In **Confirm Password**, enter the same password again.
-6. Select the **Verify you are human** check box and complete the verification.
+6. Select the **Verify you're a human** check box and complete the verification.
 7. Click **Sign Up**.
 
 > **Note:** By clicking **Sign Up**, you agree to the OpenStreetMap Terms of Use, Privacy Policy and Contributor Terms, which are linked on the form.
