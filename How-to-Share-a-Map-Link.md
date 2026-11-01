@@ -19,7 +19,7 @@ You do not need an OpenStreetMap account to share a map link.
 3. On the right side of the map, click the **Share** button.
 
    
-<img width="1903" height="938" alt="image" src="https://github.com/user-attachments/assets/fffd08a3-b2d1-42d7-b86c-ab87aa3908fb" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fffd08a3-b2d1-42d7-b86c-ab87aa3908fb" />
 
    *Figure 1. The Share button*
 
