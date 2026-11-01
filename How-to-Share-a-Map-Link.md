@@ -18,7 +18,9 @@ You do not need an OpenStreetMap account to share a map link.
 
 3. On the right side of the map, click the **Share** button.
 
-   ![[The Share button on the right side of the map, highlighted](https://claude.ai/chat/image-link)](image-link)
+   
+<img width="1903" height="938" alt="image" src="https://github.com/user-attachments/assets/fffd08a3-b2d1-42d7-b86c-ab87aa3908fb" />
+
    *Figure 1. The Share button*
 
    The **Share** panel opens.
@@ -27,7 +29,9 @@ You do not need an OpenStreetMap account to share a map link.
    - **Link:** a full link that shows the exact location in the address
    - **Short Link:** a shorter link that is easier to send by message or social media
 
-   ![[The Share panel, showing the Link and Short Link options](https://claude.ai/chat/image-link)](image-link)
+   
+<img width="322" height="639" alt="image" src="https://github.com/user-attachments/assets/f0e1c132-1a49-4dcf-9676-23a88bc197ac" />
+
    *Figure 2. The Share panel*
 
 5. Click inside the link box to select the link.
