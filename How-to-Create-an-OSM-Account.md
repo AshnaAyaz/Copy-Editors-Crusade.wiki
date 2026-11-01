@@ -9,7 +9,7 @@ Create a free OpenStreetMap (OSM) account so you can add and update information 
 
 ## Steps
 
-<img width="900" alt="The OpenStreetMap sign-up form, with the Email, Display Name, Password and Confirm Password fields, the Verify you're a human check box, the Sign Up button, and six third-party sign-up icons" src="https://github.com/user-attachments/assets/bc3c3e5c-db81-42b7-b172-2508b54ccf86" />
+<img width="800" alt="The OpenStreetMap sign-up form, with the Email, Display Name, Password and Confirm Password fields, the Verify you're a human check box, the Sign Up button, and six third-party sign-up icons" src="https://github.com/user-attachments/assets/bc3c3e5c-db81-42b7-b172-2508b54ccf86" />
 
 *Figure 1. The OpenStreetMap sign-up form.*
 
@@ -29,7 +29,7 @@ Create a free OpenStreetMap (OSM) account so you can add and update information 
 
 The OpenStreetMap **Welcome** page appears, with a **Start Mapping** button. You are logged in and can start contributing to the map.
 
-<img width="900" alt="The OpenStreetMap Welcome page, with the Start Mapping button" src="https://github.com/user-attachments/assets/09d7ec22-d707-4019-8dd7-46d8d8ac0fb5" />
+<img width="800" alt="The OpenStreetMap Welcome page, with the Start Mapping button" src="https://github.com/user-attachments/assets/09d7ec22-d707-4019-8dd7-46d8d8ac0fb5" />
 
 *Figure 2. The OpenStreetMap Welcome page after you sign up.*
 
