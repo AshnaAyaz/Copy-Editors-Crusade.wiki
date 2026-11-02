@@ -2,7 +2,7 @@
 
 Developers can use the OpenStreetMap API to read map data in their own apps. We rewrote the documentation for four read-only endpoints. These endpoints do not change the map and do not need an account or an API key.
 
-**[[Open the full API documentation on SwaggerHub](https://claude.ai/chat/SWAGGERHUB-LINK)](SWAGGERHUB-LINK)**
+**[[Open the full API documentation on SwaggerHub](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0#/)**
 
 ## Endpoints
 
