@@ -12,7 +12,7 @@
 - [[Map Note Markers and Statuses]]
 - [[How to View Notes on the Map]]
 - [[How to Add a Note to the Map]]
-- [[How to Reply to a Note]]
+- [[How to Comment on a Note]]
 
 **Getting started with editing**
 - [[How to Create an OSM Account]]
