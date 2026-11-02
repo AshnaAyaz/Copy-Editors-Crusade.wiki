@@ -18,7 +18,7 @@ Developers can use the OpenStreetMap API to read map data in their own apps. We 
 1. Read **GET /capabilities** first, to learn the limits.
 2. Then use **GET /map**, **GET /node/{id}**, or **GET /notes**, depending on what you need.
 
-All four endpoints are documented on one page: **[OpenStreetMap API – Beginner Guide on SwaggerHub](YOUR-LINK)**
+All four endpoints are documented on one page: **[OpenStreetMap API – Beginner Guide on SwaggerHub](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0)**
 
 ## Related topics
 
