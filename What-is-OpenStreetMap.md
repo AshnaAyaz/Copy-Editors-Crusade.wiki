@@ -20,9 +20,9 @@ The people who add information to OpenStreetMap are called **mappers**. Many map
 
 All the information mappers add is stored as **map data**. The OpenStreetMap website uses this data to draw the map you see. Other websites and apps can use the same data to create their own maps.
 
-<img width="800" alt="how-openstreetmap-works" src="https://github.com/user-attachments/assets/708e1f07-f10e-4882-b722-7b78c471c14f" />
+<img width="800" alt="Diagram showing how OpenStreetMap works: mappers add information, the information is stored as map data, and the map data is used by the OpenStreetMap website and other apps" src="https://github.com/user-attachments/assets/708e1f07-f10e-4882-b722-7b78c471c14f" />
 
-Figure 1. How OpenStreetMap works
+*Figure 1. How OpenStreetMap works*
 
 The map is never finished, since mappers keep adding new places and updating existing ones.
 
@@ -31,11 +31,12 @@ The map is never finished, since mappers keep adding new places and updating exi
 | If you want to… | Then… | Learn more |
 |---|---|---|
 | Look at the map | Go to [openstreetmap.org](https://www.openstreetmap.org) | [[How to Find a Place on the Map]] |
-| Improve the map | Create a free account and start mapping | |
+| Improve the map | Create a free account and start mapping | [[How to Create an OSM Account]] |
 | Use map data | Add OSM data to your own app or website | |
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
-Figure 2. The OpenStreetMap home page
+<img width="800" alt="Screenshot of the OpenStreetMap home page, showing the search box, the welcome panel, and the map" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
+
+*Figure 2. The OpenStreetMap home page*
 
 ### Who looks after OpenStreetMap
 
