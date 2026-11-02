@@ -10,9 +10,9 @@ Most online maps are made and owned by a company. OpenStreetMap is different in 
 
 | OpenStreetMap is… | This means… |
 |---|---|
-| **Made by volunteers** | People around the world add roads, buildings, shops, parks, and paths. |
-| **Open to everyone** | Anyone can create a free account and improve the map. |
-| **Free to use** | Anyone can use the map data in their own websites and apps, if they credit OpenStreetMap. |
+| **Made by volunteers** | People around the world add roads, buildings, shops, parks, paths, and other things people expect to find on maps. |
+| **Open to everyone** | Anyone can create a free OpenStreetMap account and improve the map. |
+| **Free to use** | Anyone can use OpenStreetMap data in their own websites and apps as long as they credit OpenStreetMap. |
 
 ### How the map is made
 
@@ -24,7 +24,7 @@ All the information mappers add is stored as **map data**. The OpenStreetMap web
 
 Figure 1. How OpenStreetMap works
 
-The map is never finished. Mappers keep adding new places and updating old ones, so some areas have more detail than others.
+The map is never finished, since mappers keep adding new places and updating existing ones.
 
 ### What you can do with OpenStreetMap
 
@@ -32,31 +32,31 @@ The map is never finished. Mappers keep adding new places and updating old ones,
 |---|---|---|
 | Look at the map | Go to [openstreetmap.org](https://www.openstreetmap.org) | [[How to Find a Place on the Map]] |
 | Improve the map | Create a free account and start mapping | |
-| Use the map data | Add OSM data to your own app or website | |
+| Use map data | Add OSM data to your own app or website | |
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
 Figure 2. The OpenStreetMap home page
 
 ### Who looks after OpenStreetMap
 
-OpenStreetMap was founded in 2004. In 2006, the **OpenStreetMap Foundation** was created to support the project, for example by raising money for its servers.
+OpenStreetMap was founded in 2004. In 2006, the **OpenStreetMap Foundation** was created to support and fund the project.
 
 The Foundation does **not** own the map data or control the project. The map belongs to the community of people who build it.
 
 ### Using the data
 
-OpenStreetMap data is free to use under an open license. If you use it, you must credit "OpenStreetMap contributors." For full details, see the [OpenStreetMap copyright and license page](https://www.openstreetmap.org/copyright).
+OpenStreetMap data is free to use under an open license. If you use it, be sure to credit "OpenStreetMap contributors." For full details, see the [OpenStreetMap copyright and license page](https://www.openstreetmap.org/copyright).
 
 ## Example
 
 **A new café opens on your street.**
 
 1. The café is not on OpenStreetMap yet.
-2. A local volunteer adds the café to the map, with its name and the type of place.
-3. The café is now part of the OpenStreetMap data.
-4. People viewing the map, and apps that use OpenStreetMap data, can now show the café.
+2. A local volunteer adds the café to the map, stating its name and the type of place it is.
+3. The café is now part of OpenStreetMap data.
+4. People who view the map can now see the café. Apps that use OpenStreetMap data can now show the café.
 
-This is how OpenStreetMap grows: many people each add what they know about the places around them.
+OpenStreetMap grows as people add their knowledge of the places around them.
 
 ## Related topics
 
