@@ -36,7 +36,5 @@
 - [[iD Keyboard Shortcuts]]
 
 **API reference (Swagger)**
-- GET /api/0.6/capabilities
-- GET /api/0.6/map
-- GET /api/0.6/node/#id
-- GET /api/0.6/notes
+- [[API Reference]]
+- [SwaggerHub documentation](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0)
