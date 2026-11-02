@@ -27,8 +27,8 @@ You have checked that an existing feature is a park. If it has no `leisure` key,
 |---|---|
 | `leisure` | `park` |
 
-The screenshot shows this tag already entered. Do not add it again. The numbered areas show:
-
+The example shows this tag already entered. Do not add it again. The numbered areas show:
 1. Tags and the key and value fields.
 2. Save.
 3. Upload.
+![How to Add Tags to a Feature](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/main/images/How%20to%20Add%20Tags%20to%20a%20Feature.png)
