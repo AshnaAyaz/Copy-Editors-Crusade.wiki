@@ -53,5 +53,5 @@ Here is a real open note, [note 5369308](https://www.openstreetmap.org/note/5369
 
 ## Related topics
 
-- To add a note, see [How to Add a Note to the Map](link-to-20).
-- To see notes on the map, see [How to View Notes on the Map](link-to-18).
+- To add a note, see [How to Add a Note to the Map](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Add-a-Note-to-the-Map).
+- To see notes on the map, see [How to View Notes on the Map](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-View-Notes-on-the-Map).
