@@ -18,9 +18,9 @@ Tags describe objects on the map. For example, `leisure=park` tells OpenStreetMa
 6. Enter the value in the right field. You can also choose a value from the drop-down list if one appears.
 7. Check the spelling and make sure the tag is correct for the feature.
 8. Click Save at the top right.
-9. Check the list of changes and read any warnings.
 10. Add a short comment. Say what you changed and how you checked it.
-11. Click Upload.
+11. To ask someone to check your changes, select “I would like someone to review my edits.” This is optional.
+12. Click Upload.
 
 ## Result
 
