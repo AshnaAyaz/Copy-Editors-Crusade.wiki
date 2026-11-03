@@ -44,7 +44,7 @@ Nodes and ways define locations and shapes, while relations group related elemen
 
 ## Example
 
-**One street corner can include all three element types.**
+**One street corner can include all three element types, with both kinds of way.**
 
 Imagine a bus stop on the corner of a street in your town:
 
