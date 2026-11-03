@@ -2,6 +2,12 @@
 
 Add one address to an existing building in iD, check it and save your change.
 
+## Prerequisites
+
+- You are signed in to OpenStreetMap and have opened the area in iD.
+- The building is already on the map.
+- You know the correct address and have checked the local mapping rules.
+
 ## Steps
 **Do not add the same address again. If unsure, check the local rules.**
 1. Click the building to open its details.
@@ -39,3 +45,8 @@ Leave unknown fields blank. Check and save your change.
 
 ## Source
 - [Addresses](https://wiki.openstreetmap.org/wiki/Addresses#How_to_map)
+
+## Related topics
+
+- [How to Draw a Building](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Draw-a-Building)
+- [How to Upload Your Changes](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Upload-Your-Changes)
