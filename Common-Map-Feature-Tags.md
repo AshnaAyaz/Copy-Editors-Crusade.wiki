@@ -37,6 +37,10 @@ tags to identify a shop, café or other business inside it.
 - [Retail building](https://wiki.openstreetmap.org/wiki/Tag:building%3Dretail):
   tags for businesses and surrounding land.
 
+## Related topics
+* [Tags and Map Features](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/Tags-and-Map-Features)
+* [How to Add Tags to a Feature](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Add-Tags-to-a-Feature)
+
 ## Source
 
 Adapted from selected Amenity and Building entries in
