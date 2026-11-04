@@ -21,3 +21,7 @@ You are part of a running club and you found a new (to you) route. Now you want 
 2. Perform your run.
 3. Note any landmarks that you want to tell your group about.
 4. When you return from your run, end route tracking.
+## Related Topics
+* [How to Upload a GPS Track](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Upload-a-GPS-Track)
+* [How to Add an Address](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Add-an-Address)
+* [How to Upload Your Changes](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Upload-Your-Changes)
