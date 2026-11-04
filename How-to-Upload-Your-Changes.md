@@ -37,3 +37,8 @@ Once you give the boulevard a name, the Save icon should have a “1” next to 
 2. In the Changeset Comment panel, enter the comment: “Providing a name for a boulevard people use as a park.”
 3. In the Source drop list, choose “Local Knowledge”
 4. Click the Upload button.
+
+## Related topics
+* [How to Create an OSM Account](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Create-an-OSM-Account)
+* [How to Add a Missing Place](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Add-a-Missing-Place)
+* [Armchair vs Outdoor Mapping](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/Armchair-vs-Outdoor-Mapping)
