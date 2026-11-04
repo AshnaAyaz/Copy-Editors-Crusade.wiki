@@ -37,4 +37,4 @@
 
 **API reference (Swagger)**
 - [[API Reference]]
-- [SwaggerHub documentation](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0)
+- [SwaggerHub documentation](https://app.swaggerhub.com/apis-docs/copyeditorscrusade/Crusade/1.0.0)
