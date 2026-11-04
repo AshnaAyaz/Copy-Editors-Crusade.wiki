@@ -1,5 +1,3 @@
-# How to Upload a Change to OpenStreetMap
-
 ## Summary
 When you make a change to the map and you want it to appear for other users, you need to upload it to OSM.
 For more information on uploading changes using tools other than iD, refer to the links in [this uploading overview page.](https://wiki.openstreetmap.org/wiki/Beginners_Guide_1.4.2#Uploading_your_changes_to_OSM)
@@ -18,7 +16,7 @@ For more information on uploading changes using tools other than iD, refer to th
 > The Changeset Comment panel appears on the left side of the window.
 
 2. Complete the Changeset Comment panel.
-> While changeset comments are not obligatory, they are useful to other mappers who may need more information that the change you made.
+> While changeset comments are not obligatory, they are useful to other mappers who may need more information than the change you made.
 > Also complete the Source drop list.
 
 3. Click the Upload button.
