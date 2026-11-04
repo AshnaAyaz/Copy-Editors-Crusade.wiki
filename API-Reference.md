@@ -85,4 +85,3 @@ For all parameters, responses, and error codes, see the **[full API documentatio
 - [[What is OpenStreetMap]]
 - [[OSM Data Elements: Nodes, Ways and Relations]]
 - [[What Are Map Notes]]
-- [[How to Report a Map Problem with a Note]]
