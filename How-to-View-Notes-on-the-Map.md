@@ -22,6 +22,19 @@ Use the Notes layer to see the notes that other people have left on the OpenStre
 6. Click a marker on the map to open its note. The message shows in the panel on the left. You can reply to a note if you want to add information.
 7. To hide the markers, open the **Layers** panel again and clear the **Map Notes** checkbox.
 
+## Result
+
+The Map Notes layer is on, and note markers show on the map in the area you chose. When you click a marker, the note opens in the panel on the left and you can read its message. After Step 7, the markers are hidden and the map looks as it did before.
+
+## Example
+
+You want to see what mappers have reported in the centre of Strasbourg.
+
+1. You search for "Strasbourg" and zoom in on the city centre.
+2. You open **Layers** and tick **Map Notes**. Note markers appear on the map.
+3. You click one marker. The panel on the left shows the message that a mapper left, for example a shop that has closed.
+4. You read it, then open **Layers** again and clear **Map Notes** to hide the markers.
+
 ## Related topics
 
 - [How to Add a Note to the Map](How-to-Add-a-Note-to-the-Map)
