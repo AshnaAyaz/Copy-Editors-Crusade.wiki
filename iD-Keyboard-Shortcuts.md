@@ -18,7 +18,7 @@ Zoom in quickly | Ctrl — + | Cmd — +
 Zoom out slowly | - | -
 Zoom out quickly | Ctrl — - | Cmd — -
 Toggle background layer switcher | B | B
-Toggle validation isses pane | I | I
+Toggle validation issues pane | I | I
 Toggle preferences pane | P | P
 Toggle sidebar | ` | `
 Toggle OSM data | Alt — W | Opt — W
@@ -57,9 +57,9 @@ Jump to first vertex | Home | Cmd — [
 Jump to last vertex | End | Cmd — ]
 Select parent way | Ctrl — ↑ | Cmd — ↑
 Select all nodes in selected area/line | Ctrl — ↓ | Cmd — ↓
-Cycle through parent ways (vertex navigation) | \, ↨ Pause | F15 (not available on all Macs)
+Cycle through parent ways (vertex navigation) | \ ↨ Pause | F15 (to be corrected)
 Find | Ctrl — F | Cmd — F
-Toggle edit menu | Menu | TBD
+Toggle edit menu | Menu | (Not confirmed)
 Zoom | Z | Z
 
 ## Modifying objects
