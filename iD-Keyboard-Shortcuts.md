@@ -1,22 +1,10 @@
 # Keyboard Shortcuts
 
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">These keyboard shortcuts enable mouse-free usage of the in-browser editor (iD).</p>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px"><br></p>
-<ul style="list-style-type: disc">
-<li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">For more information on features listed below, refer to the appropriate sections of the documentation.</li>
-<li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">These shortcuts may not apply on keyboards for languages that do not feature the Latin alphabet.</li>
-<li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">When you need to press several keys at once, the keys are separated in the lists below using an em-dash (—)</li>
-<li style="margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'">For Mac keyboard shortcuts, the following abbreviations were used:</li>
-</ul>
+These keyboard shortcuts enable mouse-free usage of the in-browser editor (iD).
 
-
-Used below | Found on Mac keyboard
--- | --
-Backspace | ⌫
-Cmd | command
-Ctrl | control
-Opt | option
-
+* For more information on features listed on this page, refer to the appropriate sections of the documentation.
+* Shortcuts may differ on keyboards for languages that do not feature the Latin alphabet.
+* When you need to press several keys at once, the keys are separated in the lists below using an em-dash (—)
 
 ## Navigation and view options
 
@@ -117,5 +105,3 @@ Toggle history of the selected object | Ctrl — Shift — H | Cmd — Shift —
 Toggle location (latitude/longitude) | Ctrl — Shift — L | Cmd — Shift — L
 Toggle measurement panel | Ctrl — Shift — M | Cmd — Shift — M
 
-
-<br class="Apple-interchange-newline">
