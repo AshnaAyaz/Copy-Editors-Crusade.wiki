@@ -2,7 +2,7 @@
 
 Developers can use the OpenStreetMap API to read map data in their own apps. We rewrote the documentation for four read-only endpoints. These endpoints do not change the map and do not need an account or an API key.
 
-**[[Open the full API documentation on SwaggerHub](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0#/)**
+[Open the full API documentation on SwaggerHub](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0)
 
 ## Endpoints
 
@@ -78,7 +78,7 @@ https://api.openstreetmap.org/api/0.6/notes?bbox=-0.489,51.28,0.236,51.686&close
 
 Responses are in **XML** by default. To get **JSON**, add `.json` to the path, for example `/map.json`.
 
-For all parameters, responses, and error codes, see the **[[full API documentation on SwaggerHub](https://claude.ai/chat/SWAGGERHUB-LINK)](SWAGGERHUB-LINK)**.
+For all parameters, responses, and error codes, see the **[full API documentation on SwaggerHub](https://app.swaggerhub.com/apis/copyeditorscrusade/Crusade/1.0.0)**.
 
 ## Related topics
 
