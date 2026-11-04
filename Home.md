@@ -14,8 +14,8 @@ For anyone who wants to look at the map, find places, and share them. No account
 | Find a place on the map | [[How to Find a Place on the Map]] |
 | See the map in a different style | [[How to Switch Map Layers]] |
 | Send someone a link to the map | [[How to Share a Map Link]] |
-| Save the map as an image | [[How to Export a Map Image]] |
-| Report a problem on the map | [[How to Report a Map Problem with a Note]] |
+| See problems other people reported | [[How to View Notes on the Map]] |
+| Report a problem on the map | [[How to Add a Note to the Map]] |
 
 ### I want to improve the map
 For beginner mappers who want to add or fix information.
