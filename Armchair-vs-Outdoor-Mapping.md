@@ -10,7 +10,7 @@ Tools available | Armchair mapping relies solely on resources found on the inter
 
 ## Recommendations
 * You can start mapping without fully understanding the techniques available to you.
-* You can get started with an armchair technique like aerial imagery, but once you’re comfortable using OSM, you’ll face fewer [limitations](https://wiki.openstreetmap.org/wiki/Armchair_mapping) when you use outdoor techniques.
+* You can get started with an armchair technique like aerial imagery, but once you’re comfortable using OSM, you’ll be able to do more when you use outdoor mapping techniques.
 
 ## Examples
 
