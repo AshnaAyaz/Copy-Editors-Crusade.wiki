@@ -56,13 +56,7 @@ You want to show a friend where to meet in a park.
 
 Your friend opens the link and sees the same part of the park.
 
-> **Want to mark an exact spot?** See [[How to Add a Marker to a Shared Map]].
->
-> **Want to save the map as an image?** See [[How to Export a Map Image]].
-
 ## Related topics
 
 - [[How to Find a Place on the Map]]
 - [[How to Switch Map Layers]]
-- [[How to Add a Marker to a Shared Map]]
-- [[How to Export a Map Image]]
