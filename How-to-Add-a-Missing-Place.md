@@ -4,40 +4,43 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 
 ## Prerequisites
 
-- You have an OSM account and are signed in. See [[How to Create an OSM Account]].
+- You have an OSM account. See [How to Create an OSM Account](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Create-an-OSM-Account).
 - You know the place exists and where it is, for example because you have visited it.
 - You have checked that the place is not already on the map. Search for its name in the **Search** box on openstreetmap.org.
 
 ## Steps
 
-1. On https://www.openstreetmap.org, zoom in to the street where the place is, until you can see individual buildings.
-2. Click **Edit**.
+1. Open [OpenStreetMap](https://www.openstreetmap.org/) and sign in to your account if you are not already signed in.
+2. On the map, zoom in to the location of the place you want to add so you can position the point accurately.
+3. Click **Edit**.
    iD opens in your browser and shows the same part of the map.
-3. If the **Welcome to the iD OpenStreetMap editor** window appears, click **Edit now**.
-4. In the toolbar at the top, click **Point**.
-5. Click the spot on the map where the place is.
+4. If the **Welcome to the iD OpenStreetMap editor** window appears, click **Edit now**.
+5. In the toolbar at the top, click **Point**.
+6. Click the spot on the map where the place is.
    A point appears, and the left panel shows **Select feature type**.
 
 <img width="900" alt="iD editor with numbered red markers: 1 points to the Point button in the top toolbar, 2 to the new point placed on a building, and 3 to the Search feature type box in the left panel, above a list of suggested types such as Restaurant and Park." src="https://github.com/user-attachments/assets/624bbcba-76c8-4f29-b249-20bfe8395a9c" />
 
 *Figure 1. (1) The **Point** button, (2) the new point on the map, and (3) the **Search feature type** box.*
 
-6. In the **Search feature type** box, type what kind of place it is, for example `Bakery`.
-7. Click the matching type in the list.
+7. In the **Search feature type** box, type what kind of place it is, for example `Bakery`.
+8. Click the matching type in the list.
    The panel changes to **Edit feature**. It shows the type under **Feature Type** and the details you can add under **Fields**.
-8. In the **Name** field, type the name of the place.
-9. Fill in any other fields you are sure about, such as **Address** or **Hours**.
+9. In the **Name** field, type the name of the place.
+10. Fill in any other fields you are sure about, such as **Address** or **Hours**.
 
 <img width="900" alt="iD editor's Edit feature panel with numbered red markers: 1 points to the Feature Type box showing Bakery, and 2 to the Name field filled in with Test Bakery." src="https://github.com/user-attachments/assets/100fafb5-05d9-49aa-8869-7874715c9ffa" />
 
 *Figure 2. The **Edit feature** panel: (1) the feature type, and (2) the **Name** field.*
 
-10. Press **Esc**.
+11. Press **Esc**.
     The panel closes, and the name of the place appears next to the point on the map.
 
 > **Note:** Your change is not public yet. To publish it, see [[How to Upload Your Changes]].
 
-> **Tip:** If you make a mistake, click **Undo** at the top right. To practise first, click **Start the Walkthrough** in the welcome window instead of **Edit now**.
+> **Tip:** If you make a mistake, click **Undo** at the top right.
+
+> **Tip:** To practise first, click **Start the Walkthrough** in the welcome window instead of **Edit now**.
 
 ## Result
 
