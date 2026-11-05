@@ -38,3 +38,8 @@
 **API reference (Swagger)**
 - [[API Reference]]
 - [SwaggerHub documentation](https://app.swaggerhub.com/apis-docs/copyeditorscrusade/Crusade/1.0.0)
+
+**Project overview**
+- [🎬 Watch the Project Video](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki#project-overview-video)
+
+
