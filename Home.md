@@ -57,3 +57,10 @@ This guide was rewritten by **The Copy Editors' Crusade** team as part of a docu
 - [Content strategy](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/main/Content-Strategy.md)
 
 **Team:** Anna Ovsiannikova, Ashna Ayaz, Kadria Hussein, Luigi Benetton, Macwilliam Appianing
+
+
+## Project Overview Video
+
+Watch our project overview video showcasing the original OpenStreetMap documentation, key audit findings, improved Wiki topics, and API documentation.
+
+[View the Project Overview Video](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/main/Copy%20Editors%27%20Crusade.mp4)
