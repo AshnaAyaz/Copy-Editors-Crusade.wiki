@@ -12,11 +12,11 @@ When you make any changes to the map and you want them to appear for other users
 > The number of changes you have to upload appears to the right of the icon.
 > The Changeset Comment panel appears on the left side of the window.
 
-1. Complete the Changeset Comment panel.
+2. Complete the Changeset Comment panel.
 > While changeset comments are not obligatory, they are useful to other mappers who may need more information about the change you made.
 > Also complete the Source drop list.
 
-1. Click the Upload button.
+3. Click the Upload button.
 
 ## Result
 
