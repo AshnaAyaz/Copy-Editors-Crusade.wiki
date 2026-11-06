@@ -5,15 +5,15 @@ The project focuses on improving the clarity, usability, and accessibility of Op
 
 ## Watch the Video
 
-[![Watch the Copy Editors' Crusade project overview video](https://img.youtube.com/vi/EP1Rduqbf4A/hqdefault.jpg)](https://youtu.be/EP1Rduqbf4A)
+[![Watch the Copy Editors' Crusade project video](https://img.youtube.com/vi/OYg05t4EL5M/hqdefault.jpg)](https://youtu.be/OYg05t4EL5M)
 
-**[Watch the Project Overview Video on YouTube](https://youtu.be/EP1Rduqbf4A)**
+**[Watch the Project Overview Video on YouTube](https://youtu.be/OYg05t4EL5M)**
 
 ## What the Video Covers
 
 - **Documentation audit:** Examining the original OSM documentation and identifying areas for improvement.
-- **Before and after:** Demonstrating how the rewritten Wiki topics improve clarity, organization, and usability.
-- **Structured documentation:** Organizing information into concept, task, and reference topics.
+- **Documentation improvements:** Demonstrating how the rewritten Wiki topics improve clarity, organization, and usability.
+- **Task documentation:** Showing how the "How to Add a Missing Place" guide provides clear steps and annotated screenshots.
 - **API documentation:** Presenting the selected OSM API endpoints documented using SwaggerHub and OpenAPI.
 
 ## Explore the Project
