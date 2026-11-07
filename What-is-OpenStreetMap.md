@@ -32,7 +32,7 @@ The map is never finished, since mappers keep adding new places and updating exi
 |---|---|---|
 | Look at the map | Go to [openstreetmap.org](https://www.openstreetmap.org) | [[How to Find a Place on the Map]] |
 | Improve the map | Create a free account and start mapping | [[How to Create an OSM Account]] |
-| Use map data | Add OSM data to your own app or website | |
+| Use map data | Add OSM data to your own app or website | [[API Reference]] |
 
 <img width="800" alt="Screenshot of the OpenStreetMap home page, showing the search box, the welcome panel, and the map" src="https://github.com/user-attachments/assets/46dc9fab-48f6-4744-8f22-d99eb1cd65c9" />
 
