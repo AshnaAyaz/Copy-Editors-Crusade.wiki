@@ -18,7 +18,8 @@ Anyone can add a note, with or without an account. If you log in first, your not
 
 A note goes through four stages.
 
-![Diagram of the four stages of a note: new, open, resolved and hidden.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/main/note-life-cycle-markers.png)
+![Diagram of the four stages of a note: new, open, resolved and hidden.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/fc67e71689482dc2d003688d8d05a61dc32324df/images/note-life-cycle-markers.png)
+
 *Figure 1. The life of a map note, from new to hidden.*
 
 - **New:** you are still writing the note.
@@ -46,7 +47,7 @@ Here is a real open note, [note 5369308](https://www.openstreetmap.org/note/5369
 3. A mapper reads the note and checks it. If it is correct, the mapper adds the tunnel to the map and resolves the note.
 4. Seven days after the note is resolved, it is hidden and no longer shows on the map.
 
-![Open note on the map, shown as a red marker, with a message that the Franklin Ave and Botanic Garden stations are connected by a tunnel that needs to be mapped.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/4c3291d9473e48ca78cbcabfbd558ce6dd0df4bc/open_note_example.png)
+![Open note on the map, shown as a red marker, with a message that the Franklin Ave and Botanic Garden stations are connected by a tunnel that needs to be mapped.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/da980200f551313485be4c9ed328c64fedd1de76/images/open_note_example.png)
 
 *Figure 2. An open note on the OpenStreetMap map (note 5369308).*
 
