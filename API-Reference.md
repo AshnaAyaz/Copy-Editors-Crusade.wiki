@@ -9,7 +9,7 @@ Developers can use the OpenStreetMap API to read map data in their own apps. We 
 | Endpoint | What it does | Benefit | Written by |
 |---|---|---|---|
 | **GET /capabilities** | Returns the server's limits and current status | Avoid failed requests by checking the limits first | Kadria Hussein |
-| **GET /map** | Returns all the map data inside a small area: points (nodes), lines and shapes (ways), and groups (relations) | Get everything in an area, with complete shapes, in one request | Ashna Ayaz |
+| **GET /map** | Returns all the map data inside a given area: points (nodes), lines and shapes (ways), and groups (relations) | Get all map data inside a given area, with complete shapes, in one request instead of multiple requests | Ashna Ayaz |
 | **GET /node/{id}** | Returns one point on the map, with its location and details (tags) | Get one place's details quickly, without downloading a whole area | Anna Ovsiannikova |
 | **GET /notes** | Returns the notes inside an area. A note is a short message pinned to a place, for example "This shop has closed." | Show where people reported problems, so they can be found and fixed | Macwilliam Appianing |
 
@@ -30,7 +30,7 @@ Developers can use the OpenStreetMap API to read map data in their own apps. We 
 | **Relation** | A group of nodes and ways, such as a bus route |
 | **Tag** | A label that describes something, such as `amenity=cafe` |
 | **Note** | A short message pinned to a place on the map to report a problem |
-| **Bounding box (bbox)** | A rectangle on the map, written as four numbers: `left,bottom,right,top` |
+| **Bounding box (bbox)** | A rectangle on the map, delineated using four numbers that represent the sides of the rectangle in this order: left (west longitude), bottom (south latitude), right (east longitude), top (north longitude) |
 
 ## Bounding box
 
@@ -43,7 +43,7 @@ Developers can use the OpenStreetMap API to read map data in their own apps. We 
 | right | East edge (longitude) |
 | top | North edge (latitude) |
 
-> **Tip:** Longitude comes first, then latitude. Many map tools show latitude first, so check the order.
+> **Tip:** Tip: To create an OSM bounding box, state longitude before latitude. Map tools generally show latitude first, so check the order when you use coordinates for a bounding box.
 
 | Endpoint | Largest area | Good size |
 |---|---|---|
@@ -58,7 +58,7 @@ Check the limits and status:
 https://api.openstreetmap.org/api/0.6/capabilities
 ```
 
-Get the map data for a few streets in downtown Toronto:
+Get map data for a few streets in downtown Toronto:
 
 ```
 https://api.openstreetmap.org/api/0.6/map?bbox=-79.3880,43.6420,-79.3850,43.6440
