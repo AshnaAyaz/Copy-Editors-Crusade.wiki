@@ -14,7 +14,7 @@ Use a note to tell mappers about mistakes or missing elements on the map. Your n
 3. Zoom in on the map until you can see the problem clearly.
 4. On the right side of the map, click the **Add a note to the map** button. It has a speech bubble icon.
 
-   ![The OpenStreetMap website with the first four steps marked: the address bar, the search box with the magnifying glass button, the zoomed map, and the Add a note to the map button.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/d05179266a874c332c5622abcab4eef62998c6dd/how_to_add_a_note_step_1-4.png)
+   ![The OpenStreetMap website with the first four steps marked: the address bar, the search box with the magnifying glass button, the zoomed map, and the Add a note to the map button.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/b3c68b2937ffb7c17f01d56bf5143710af4150e4/images/how_to_add_a_note_step_1-4.png)
 
    *Figure 1. Steps 1 to 4 on the OpenStreetMap website.*
 
@@ -23,7 +23,7 @@ Use a note to tell mappers about mistakes or missing elements on the map. Your n
 6. In the New Note box to the left of the screen, write a short, clear message that tells mappers what is wrong or missing. Write plain text. Web addresses become links, but other formatting does not work.
 7. Click **Add Note** to send your note.
 
-   ![The map with the new note marker on the spot of the problem, and the New Note box with a message typed in the text box.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/bf1244ed1137ac4631e550d3d06874c91c83d382/new_note_with_message.png)
+   ![The map with the new note marker on the spot of the problem, and the New Note box with a message typed in the text box.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/736538bd5492914bb7d34469c1e8947c636fc8a5/images/new_note_with_message.png)
 
    *Figure 2. The new note marker and the New Note box with a message.*
 
@@ -33,7 +33,7 @@ Use a note to tell mappers about mistakes or missing elements on the map. Your n
 Your note shows on the map as a red marker. This means it is open because nobody has dealt with it yet. Other people can reply to it. A mapper may check it, update the map and resolve the note.
 
 
-   ![Open note on the map, shown as a red marker, with a message.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/6cc571a53d03a3f643cc90f1888b0e13edb449b1/open_note_your_message.png)
+   ![Open note on the map, shown as a red marker, with a message.](https://github.com/AshnaAyaz/Copy-Editors-Crusade/blob/bc0cdbbbe7c3032b1c58b850306b4529b98d6803/images/open_note_your_message.png)
 
 *Figure 4. An open note on the map.*
 
