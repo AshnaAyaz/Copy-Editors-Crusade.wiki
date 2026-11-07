@@ -4,7 +4,7 @@ If a shop, café or other place you know is missing from OpenStreetMap, you can 
 
 ## Prerequisites
 
-- You have an OSM account. See [How to Create an OSM Account](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Create-an-OSM-Account).
+- You have an OSM account. If you don't, refer to [How to Create an OSM Account](https://github.com/AshnaAyaz/Copy-Editors-Crusade/wiki/How-to-Create-an-OSM-Account).
 - You know the place exists and where it is, for example because you have visited it.
 - You have checked that the place is not already on the map. Search for its name in the **Search** box on openstreetmap.org.
 
