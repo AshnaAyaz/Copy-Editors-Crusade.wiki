@@ -14,7 +14,7 @@ You do not need an OpenStreetMap account to search the map.
 1. Go to [openstreetmap.org](https://www.openstreetmap.org/).
 2. In the **Search** box at the top left of the page, type the name of the place you want to find.
 
-   You can search for:
+   You can search for all sorts of places, such as:
    - A city or town, for example `Toronto`
    - A street or address, for example `100 Queen Street West, Toronto`
    - A type of place in an area, for example `bakery Toronto`
