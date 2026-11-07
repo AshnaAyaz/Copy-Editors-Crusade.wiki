@@ -5,16 +5,16 @@ OpenStreetMap (OSM) uses tags to describe places and objects on the map. These p
 ## Map features and tags
 
 A map feature represents something in the real world, such as a footpath or a building. OSM uses elements called nodes, ways and relations to
-represent these features. Tags describe what the elements represent. For example, a way can show the shape of a path. Its tags tell us what kind of path it is and give other details.
+represent these features. Tags describe what the elements represent. For example, a way can show the shape of a path. Its tags tell us what kind of path it is and provide other details.
 
 ## Keys and values
 
 Each tag has two parts: a key and a value.
 
-- The key tells us what kind of information the tag gives.
+- The key tells us what kind of information the tag provide.
 - The value gives the specific information.
 
-Tags are written as `key=value`. The equals sign separates the key from the value. The key comes before the equals sign. The value comes after it.
+Tags are written as `key=value`. The equal sign separates the key from the value. The key comes before the equal sign. The value comes after it.
 
 ## Several tags on one feature
 
